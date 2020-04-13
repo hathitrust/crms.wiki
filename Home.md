@@ -1,3 +1,5 @@
 Welcome to the CRMS wiki!
 
-We will be migrating documents here from our internal Confluence site. 
+We will be migrating documents here from our internal Confluence site. Start with the Developer Overview document.
+
+Other HathiTrust developers: please edit and/or suggest refinements.
