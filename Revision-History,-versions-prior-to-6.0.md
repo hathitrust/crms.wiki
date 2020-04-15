@@ -224,7 +224,7 @@ Avoid loading multiple volumes by the same author in the training area.
 
 **Version 5.2.3 - May 3, 2016**
 
-CRI-aware `[overnight.pl](http://overnight.pl)`
+CRI-aware `overnight.pl`
 
 Better label for CRI exports in System Summary.
 
@@ -302,7 +302,7 @@ Add 'current rights' display for expert and above in Review page.
 
 Fix 403 error on download links from institution-specific user stats pages.
 
-Download-related code migrated to new module `[Downloads.pm](http://Downloads.pm)`.
+Download-related code migrated to new module `Downloads.pm`.
 
 **Version 4.11.16 - November 30, 2015**
 
@@ -400,7 +400,7 @@ Fix issue with Final Determinations page date vs timestamp comparison with start
 
 **Version 4.10.3 - August 13, 2015**
 
-Add `StringifySql()` to display wildcarded parameters in `[Utilities.pm](http://Utilities.pm)`.
+Add `StringifySql()` to display wildcarded parameters in `Utilities.pm`.
 
 Export Stats tables now use `newexportstats` table in advance of removing old schema, major rewrite.
 
@@ -420,7 +420,7 @@ JavaScript `use strict` removed for production use.
 
 Open Flash Charts replaced with Highcharts.
 
-All graph drawing functionality migrated to `[Graph.pm](http://Graph.pm)` and called directly from `getExportStats`.
+All graph drawing functionality migrated to `Graph.pm` and called directly from `getExportStats`.
 
 `exportstats` table partially migrated to new, more normalized, format (temporarily called `newexportstats` pending full migration in subsequent version).
 
@@ -512,7 +512,7 @@ Add weekly out-of-system notices and Wednesday progress reports. (Put `cron` job
 
 **Version 4.9.5 - December 18, 2014**
 
-Fix two instances of `$self` instead of `$crms` that prevented `[inherit.pl](http://inherit.pl)` from running.
+Fix two instances of `$self` instead of `$crms` that prevented `inherit.pl` from running.
 
 Initial implementation of `GetAllAuthors()`.
 
@@ -520,7 +520,7 @@ Initial implementation of `GetAllAuthors()`.
 
 Finish transition from `selectall_arrayref()` to `SelectAll()`, more wildcarding.
 
-`[training.pl](http://training.pl)`: change `-t` flag to `-d` by principle of least surprise.
+`training.pl`: change `-t` flag to `-d` by principle of least surprise.
 
 `LinkToMirlynDetails()` uses Bill's `HTID` URL template.
 
@@ -582,7 +582,7 @@ No longer display institutional stats menu items for admins, instead link to pag
 
 **Version 4.8.16 - September 16, 2014**
 
-`[gov.pl](http://gov.pl)` simplified to remove unused report types, ignore date, and delete from `und` table when done.
+`gov.pl` simplified to remove unused report types, ignore date, and delete from `und` table when done.
 
 Simplify Dashboard review institution breakdown to use names from `institutions` table instead of e-mail suffix.
 
@@ -818,7 +818,7 @@ Use simplified XPath interface with local-name() in case MARC XML has namespace 
 
 **Version 4.5.4 - October 30, 2013**
 
-Remove dependance on the now defunct [http://www.loc.gov/MARC21/slim](http://www.loc.gov/MARC21/slim "http://www.loc.gov/MARC21/slim") namespace.
+Remove dependency on the now defunct [http://www.loc.gov/MARC21/slim](http://www.loc.gov/MARC21/slim "http://www.loc.gov/MARC21/slim") namespace.
 
 Do not continue candidates check if rights info is unavailable.
 
@@ -852,7 +852,7 @@ Unlock queue item if volume approval fails due to form resubmission in the Provi
 
 **Version 4.4.6 - Octobber 14, 2013**
 
-Add `[crms-experts@umich.edu](mailto:crms-experts@umich.edu)` link to the Review page.
+Add `crms-experts` mailto link to the Review page.
 
 **Version 4.4.5 - Octobber 8, 2013**
 
@@ -1147,7 +1147,7 @@ Inheritance reports now get the "CRMS Prod:" prefix as was intended in version 3
 
 Add mechanism to swiss by default when doing a conflict or conditional match; this behavior can be turned on/off at runtime (currently off).
 
-Store version number in [CRMS.pm](http://CRMS.pm) instead of [header.tt](http://header.tt) (one less file to change every version).
+Store version number in `CRMS.pm` instead of `header.tt` (one less file to change every version).
 
 Standardize on "CRMS Prod:" as the prefix for all reports generated in production.
 
@@ -1545,7 +1545,7 @@ Connect to rights DB only on demand instead of at CRMS object init time to preve
 
 **Version 2.0.2 - July 15, 2010**
 
-No longer call [populate_rights_data.pl](http://populate_rights_data.pl) from overnight processing. The rights DB scripts will simply look for the latest export file.
+No longer call `populate_rights_data.pl` from overnight processing. The rights DB scripts will simply look for the latest export file.
 
 **Version 2.0.1 - July 7, 2010**
 
