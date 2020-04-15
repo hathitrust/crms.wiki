@@ -6,7 +6,7 @@ For Version 6.0 release notes going forward see Updates to CRMS 6.0.
 
 Remove external admin and RCPC reviewer types.
 
-Add -q option to `[training.pl](http://training.pl)` to suppress loading single reviews.
+Add -q option to `training.pl` to suppress loading single reviews.
 
 Add `debugSql` and `debugVar` displays.
 
@@ -40,7 +40,7 @@ Fix institution prediction default violating foreign key constraint.
 
 Rebranded page header with HathiTrust logo, mailto link removed.
 
-VIAF warning code rewritten to use JSON API and migrated to module `[VIAF.pm](http://VIAF.pm)`.
+VIAF warning code rewritten to use JSON API and migrated to module `VIAF.pm`.
 
 Keep local copy of Rights Database attributes and reasons tables.
 
