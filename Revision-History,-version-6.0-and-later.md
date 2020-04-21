@@ -1,18 +1,22 @@
 Release notes for CRMS starting with **Version 6.0 - January 25, 2017**. For prior release notes see archived "Updates to CRMS."
 
-<span><span class="s1">**Version 8.2.11 - April 13, 2020**</span></span>
+**Version 8.2.12 - April 21, 2020**
 
-<span>Use US cities list for undetermined place of publication in Core and State Gov Docs projects. ([HT-1390](https://tools.lib.umich.edu/jira/browse/HT-1390))</span>
+Publication date project setup. ([HT-2328](https://tools.lib.umich.edu/jira/browse/HT-2328))
 
-<span><span class="s1">**Version 8.2.10 - April 10, 2020**</span></span>
+**Version 8.2.11 - April 13, 2020**
 
-<span>Create `catalog` table with `leader` and `008` fields for scoping queries. ([HT-2325](https://tools.lib.umich.edu/jira/browse/HT-2325))</span>
+Use US cities list for undetermined place of publication in Core and State Gov Docs projects. ([HT-1390](https://tools.lib.umich.edu/jira/browse/HT-1390))
+
+**Version 8.2.10 - April 10, 2020**
+
+Create `catalog` table with `leader` and `008` fields for scoping queries. ([HT-2325](https://tools.lib.umich.edu/jira/browse/HT-2325))
 
 <span><span class="s1">**Version 8.2.9 - April 9, 2020**</span></span>
 
-<span>Downcase login credentials. ([HT-2324](https://tools.lib.umich.edu/jira/browse/HT-2324))</span>
+Downcase login credentials. ([HT-2324](https://tools.lib.umich.edu/jira/browse/HT-2324))
 
-<span>Get rid of log pollution from undef warnings. ([HT-2317](https://tools.lib.umich.edu/jira/browse/HT-2317))</span>
+Get rid of log pollution from undef warnings. ([HT-2317](https://tools.lib.umich.edu/jira/browse/HT-2317))
 
 <span>Review should not submit if reviewer hits Enter after typing pub date. ([HT-2256](https://tools.lib.umich.edu/jira/browse/HT-2256))</span>
 
