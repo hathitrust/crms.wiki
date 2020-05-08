@@ -1,8 +1,12 @@
 Release notes for CRMS starting with **Version 6.0 - January 25, 2017**. For prior release notes see archived "Updates to CRMS."
 
+**Version 8.2.13 - May 8, 2020**
+
+Approximate date checkbox for Publication Date project. ([HT-2359](https://tools.lib.umich.edu/jira/browse/HT-2359))
+
 **Version 8.2.12 - April 21, 2020**
 
-Publication date project setup. ([HT-2328](https://tools.lib.umich.edu/jira/browse/HT-2328))
+Publication Date project setup. ([HT-2328](https://tools.lib.umich.edu/jira/browse/HT-2328))
 
 **Version 8.2.11 - April 13, 2020**
 
