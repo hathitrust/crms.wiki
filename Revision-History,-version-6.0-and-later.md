@@ -1,5 +1,9 @@
 Release notes for CRMS starting with **Version 6.0 - January 25, 2017**. For prior release notes see archived "Updates to CRMS."
 
+**Version 8.2.15 - May 12, 2020**
+
+Fix `pdus/gfv` volumes sneaking into Publication Date project.
+
 **Version 8.2.14 - May 12, 2020**
 
 My Unprocessed Reviews page sorts by review date descending by default.
