@@ -1,5 +1,9 @@
 Release notes for CRMS starting with **Version 6.0 - January 25, 2017**. For prior release notes see archived "Updates to CRMS."
 
+**Version 8.2.14 - May 12, 2020**
+
+My Unprocessed Reviews page sorts by review date descending by default.
+
 **Version 8.2.13 - May 8, 2020**
 
 Approximate date checkbox for Publication Date project. ([HT-2359](https://tools.lib.umich.edu/jira/browse/HT-2359))
