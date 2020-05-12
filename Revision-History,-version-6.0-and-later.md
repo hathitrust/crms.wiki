@@ -20,33 +20,33 @@ Use US cities list for undetermined place of publication in Core and State Gov D
 
 Create `catalog` table with `leader` and `008` fields for scoping queries. ([HT-2325](https://tools.lib.umich.edu/jira/browse/HT-2325))
 
-<span><span class="s1">**Version 8.2.9 - April 9, 2020**</span></span>
+**Version 8.2.9 - April 9, 2020**
 
 Downcase login credentials. ([HT-2324](https://tools.lib.umich.edu/jira/browse/HT-2324))
 
 Get rid of log pollution from undef warnings. ([HT-2317](https://tools.lib.umich.edu/jira/browse/HT-2317))
 
-<span>Review should not submit if reviewer hits Enter after typing pub date. ([HT-2256](https://tools.lib.umich.edu/jira/browse/HT-2256))</span>
+Review should not submit if reviewer hits Enter after typing pub date. ([HT-2256](https://tools.lib.umich.edu/jira/browse/HT-2256))
 
-<span><span class="s1">**Version 8.2.8 - March 11, 2020**</span></span>
+**Version 8.2.8 - March 11, 2020**
 
-<span>Turn off hold limit for Crown Copyright project. ([HT-2301](https://tools.lib.umich.edu/jira/browse/HT-2301))</span>
+Turn off hold limit for Crown Copyright project. ([HT-2301](https://tools.lib.umich.edu/jira/browse/HT-2301))
 
-<span><span class="s1">**Version 8.2.7 - March 2, 2020**</span></span>
+**Version 8.2.7 - March 2, 2020**
 
-<span>Fix<span style="color: rgb(23,43,77);text-decoration: none;"> location for exporting .rights files in Production</span>. ([HT-2283](https://tools.lib.umich.edu/jira/browse/HT-2283))</span>
+Fix<span style="color: rgb(23,43,77);text-decoration: none;"> location for exporting .rights files in Production</span>. ([HT-2283](https://tools.lib.umich.edu/jira/browse/HT-2283))
 
-<span><span class="s1">**Version 8.2.6 - February 27, 2020**</span></span>
+**Version 8.2.6 - February 27, 2020**
 
-<span>Add README.md and LICENSE.txt for GitHub hosting. ([HT-1846](https://tools.lib.umich.edu/jira/browse/HT-1846))</span>
+Add README.md and LICENSE.txt for GitHub hosting. ([HT-1846](https://tools.lib.umich.edu/jira/browse/HT-1846))
 
-<span><span class="s1">**Version 8.2.5 - February 27, 2020**</span></span>
+**Version 8.2.5 - February 27, 2020**
 
-<span>Fix SQL error in Active Reviews search by Volumes.</span>
+Fix SQL error in Active Reviews search by Volumes.
 
-<span>Migrate `queueSize`, `swissByDefault`, and `outlierSeconds` from `bin/crms.cfg` to project variables.</span>
+Migrate `queueSize`, `swissByDefault`, and `outlierSeconds` from `bin/crms.cfg` to project variables.
 
-<span>Fix incorrect e-mail link in messages sent to experts.</span>
+Fix incorrect e-mail link in messages sent to experts.
 
 Clean up e-mail addresses in `bin/crms.cfg` configuration file.
 
