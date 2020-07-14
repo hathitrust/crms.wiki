@@ -1,5 +1,9 @@
 Release notes for CRMS starting with **Version 6.0 - January 25, 2017**. For prior release notes see archived "Updates to CRMS."
 
+**Version 8.2.17 - July 14, 2020**
+
+`imgsrv` command to warm page image cache for volumes in queue. ([HT-2250](https://tools.lib.umich.edu/jira/browse/HT-2250))
+
 **Version 8.2.16 - May 12, 2020**
 
 Do not invalidate reviews cross-project. ([HT-2360](https://tools.lib.umich.edu/jira/browse/HT-2360))
