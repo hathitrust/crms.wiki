@@ -1,5 +1,13 @@
 Release notes for CRMS starting with **Version 6.0 - January 25, 2017**. For prior release notes see archived "Updates to CRMS."
 
+**Version 8.2.20 - July 15, 2020**
+
+Only enumerate institutions with `enabled!=0` in nightly list. ([HT-2469](https://tools.lib.umich.edu/jira/browse/HT-2469))
+
+**Version 8.2.19 - July 14, 2020**
+
+Only enumerate institutions with `enabled=1` in nightly list. ([HT-2469](https://tools.lib.umich.edu/jira/browse/HT-2469))
+
 **Version 8.2.18 - July 14, 2020**
 
 Generate a nightly institution id list and upload to public webpage. ([HT-2469](https://tools.lib.umich.edu/jira/browse/HT-2469))
