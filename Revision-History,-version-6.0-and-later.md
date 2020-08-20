@@ -18,7 +18,7 @@ Generate a nightly institution id list and upload to public webpage. ([HT-2469](
 
 **Version 8.2.17 - July 14, 2020**
 
-`imgsrv` command to warm page image cache for volumes in queue. ([HT-2250](https://tools.lib.umich.edu/jira/browse/HT-2250))
+Initial version of `imgsrv` command to warm page image cache for volumes in queue. ([HT-2250](https://tools.lib.umich.edu/jira/browse/HT-2250))
 
 **Version 8.2.16 - May 12, 2020**
 
