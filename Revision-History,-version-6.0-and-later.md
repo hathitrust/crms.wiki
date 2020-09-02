@@ -1,5 +1,9 @@
 Release notes for CRMS starting with **Version 6.0 - January 25, 2017**. For prior release notes see archived "Updates to CRMS."
 
+**Version 8.2.22 - September 2, 2020**
+
+Edit text and turn on CRMS inactivity reminder (bump 1 week to 2 weeks). ([HT-2602](https://tools.lib.umich.edu/jira/browse/HT-2602))
+
 **Version 8.2.21 - August 20, 2020**
 
 Warm `imgsrv` cache with first 20 pages of volumes in queue to speed up PageTurner. ([HT-2250](https://tools.lib.umich.edu/jira/browse/HT-2250))
