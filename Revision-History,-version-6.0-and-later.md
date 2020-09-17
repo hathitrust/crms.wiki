@@ -1,6 +1,6 @@
 Release notes for CRMS starting with **Version 6.0 - January 25, 2017**. For prior release notes see archived "Updates to CRMS."
 
-**Version 8.3 - September 17, 2020**
+**Version 8.3 - in dev September 17, 2020**
 
 Alert for new ingest on CC license. ([HT-2604](https://tools.lib.umich.edu/jira/browse/HT-2604))
 
