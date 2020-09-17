@@ -1,5 +1,11 @@
 Release notes for CRMS starting with **Version 6.0 - January 25, 2017**. For prior release notes see archived "Updates to CRMS."
 
+**Version 8.3 - September 17, 2020**
+
+Alert for new ingest on CC license. ([HT-2604](https://tools.lib.umich.edu/jira/browse/HT-2604))
+
+Add interface for viewing filtered volumes.
+
 **Version 8.2.22 - September 2, 2020**
 
 Edit text and turn on CRMS inactivity reminder (bump 1 week to 2 weeks). ([HT-2602](https://tools.lib.umich.edu/jira/browse/HT-2602))
