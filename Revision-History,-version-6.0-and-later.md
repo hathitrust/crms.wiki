@@ -1,6 +1,6 @@
 Release notes for CRMS starting with **Version 6.0 - January 25, 2017**. For prior release notes see archived "Updates to CRMS."
 
-Version 8.3.1 - September 22, 2020
+**Version 8.3.1 - September 22, 2020**
 
 Fix issue with "jump to" disabling further paging on search pages. ([HT-2637](https://tools.lib.umich.edu/jira/browse/HT-2637))
 
