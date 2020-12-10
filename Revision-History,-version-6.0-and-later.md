@@ -2,6 +2,12 @@ Release notes for CRMS starting with **Version 6.0 - January 25, 2017**. For pri
 
 **Version 8.3.2 - in dev September 29, 2020**
 
+Replace instances of CRMS-Admin with CRMS-Experts mailing list. ([HT-2751](https://tools.lib.umich.edu/jira/browse/HT-2751))
+
+Expose inactivity reminder as a flag that admins can view enable/disable.  ([HT-2755](https://tools.lib.umich.edu/jira/browse/HT-2755))
+
+Updates for 2021 rollover.
+
 Remove unused PDFs as part of documentation link review and update. ([HT-2651](https://tools.lib.umich.edu/jira/browse/HT-2651))
 
 **Version 8.3.1 - September 22, 2020**
