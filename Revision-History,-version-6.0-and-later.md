@@ -1,5 +1,9 @@
 Release notes for CRMS starting with **Version 6.0 - January 25, 2017**. For prior release notes see archived "Updates to CRMS."
 
+**Version 8.3.3 - January 5, 2021**
+
+Update Publication Date project dates. ([HT-2790](https://tools.lib.umich.edu/jira/browse/HT-2790))
+
 **Version 8.3.2 - December 14, 2020**
 
 Replace instances of CRMS-Admin with CRMS-Experts mailing list. ([HT-2751](https://tools.lib.umich.edu/jira/browse/HT-2751))
