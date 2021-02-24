@@ -1,5 +1,9 @@
 Release notes for CRMS starting with **Version 6.0 - January 25, 2017**. For prior release notes see archived "Updates to CRMS."
 
+**Version 8.3.6 - February 24, 2021**
+
+Remove `ht_institutions.template` from auth logic ([HT-2830](https://tools.lib.umich.edu/jira/browse/HT-2830))
+
 **Version 8.3.5 - January 25, 2021**
 
 Change dates on Publicaiton Date project due to Y-125 change. ([HT-2808](https://tools.lib.umich.edu/jira/browse/HT-2808))
