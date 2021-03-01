@@ -1,5 +1,9 @@
 Release notes for CRMS starting with **Version 6.0 - January 25, 2017**. For prior release notes see archived "Updates to CRMS."
 
+**Version 8.3.7 - March 1, 2021**
+
+Correct `p=adminUserRateInst` links from Institutions page ([HT-2849](https://tools.lib.umich.edu/jira/browse/HT-2849))
+
 **Version 8.3.6 - February 24, 2021**
 
 Remove `ht_institutions.template` from auth logic ([HT-2830](https://tools.lib.umich.edu/jira/browse/HT-2830))
