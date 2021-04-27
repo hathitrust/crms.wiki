@@ -1,5 +1,9 @@
 Release notes for CRMS starting with **Version 6.0 - January 25, 2017**. For prior release notes see archived "Updates to CRMS."
 
+**Version 8.3.8 - April 27, 2021**
+
+Add Licensing interface for adding CC and `man` rights for immediate export ([HT-2872](https://tools.lib.umich.edu/jira/browse/HT-2872))
+
 **Version 8.3.7 - March 1, 2021**
 
 Correct `p=adminUserRateInst` links from Institutions page ([HT-2849](https://tools.lib.umich.edu/jira/browse/HT-2849))
