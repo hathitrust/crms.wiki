@@ -1,5 +1,15 @@
 Release notes for CRMS starting with **Version 6.0 - January 25, 2017**. For prior release notes see archived "Updates to CRMS."
 
+**Version 8.4 - May 6, 2021**
+
+Add `pd-pvt` attr and `pvt` reason to Licensing interface
+
+Licensing can put a comment on JIRA HTS-* ticket ([HT-2949](https://tools.lib.umich.edu/jira/browse/HT-2949))
+
+Allow non-admin access to list of admin-only pages ([HT-2942](https://tools.lib.umich.edu/jira/browse/HT-2942))
+
+Licensing daily export report ([HT-2943](https://tools.lib.umich.edu/jira/browse/HT-2943))
+
 **Version 8.3.8 - April 27, 2021**
 
 Add Licensing interface for adding CC and `man` rights for immediate export ([HT-2872](https://tools.lib.umich.edu/jira/browse/HT-2872))
