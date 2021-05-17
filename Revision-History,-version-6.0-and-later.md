@@ -1,5 +1,9 @@
 Release notes for CRMS starting with **Version 6.0 - January 25, 2017**. For prior release notes see archived "Updates to CRMS."
 
+**Version 8.4.2 - May 17, 2021**
+
+Fix issue with Licensing report not adding Jira comments ([HT-2973](https://tools.lib.umich.edu/jira/browse/HT-2973))
+
 **Version 8.4.1 - May 11, 2021**
 
 Fix Add to Queue Jira link display in Special project queue list ([HT-2967](https://tools.lib.umich.edu/jira/browse/HT-2967))
