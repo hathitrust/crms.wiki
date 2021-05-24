@@ -1,5 +1,9 @@
 Release notes for CRMS starting with **Version 6.0 - January 25, 2017**. For prior release notes see archived "Updates to CRMS."
 
+**Version 8.4.3 - May 24, 2021**
+
+Licensing page form submission switched to POST ([HT-2980](https://tools.lib.umich.edu/jira/browse/HT-2980))
+
 **Version 8.4.2 - May 17, 2021**
 
 Fix issue with Licensing report not adding Jira comments ([HT-2973](https://tools.lib.umich.edu/jira/browse/HT-2973))
