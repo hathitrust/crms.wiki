@@ -1,5 +1,9 @@
 Release notes for CRMS starting with **Version 6.0 - January 25, 2017**. For prior release notes see archived "Updates to CRMS."
 
+**Version 8.4.4 - May 28, 2021**
+
+Generate list of institution names + entity IDs ([HT-2958](https://tools.lib.umich.edu/jira/browse/HT-2958))
+
 **Version 8.4.3 - May 24, 2021**
 
 Licensing page form submission switched to POST ([HT-2980](https://tools.lib.umich.edu/jira/browse/HT-2980))
