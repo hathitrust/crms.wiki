@@ -1,5 +1,9 @@
 Release notes for CRMS starting with **Version 6.0 - January 25, 2017**. For prior release notes see archived "Updates to CRMS."
 
+**Version 8.4.7 - August 9, 2021**
+
+Clean up Core review data with oddball `renDate` values. ([HT-2747](https://tools.lib.umich.edu/jira/browse/HT-2747))
+
 **Version 8.4.6 - August 2, 2021**
 
 Fix missing volume title from Track Volumes.
