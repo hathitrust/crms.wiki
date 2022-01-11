@@ -1,5 +1,15 @@
 Release notes for CRMS starting with **Version 6.0 - January 25, 2017**. For prior release notes see archived "Updates to CRMS."
 
+**Version 8.4.8 - January 11, 2022**
+
+Dynamically generate Publication Date date cheat sheet. ([HT-3274](https://tools.lib.umich.edu/jira/browse/HT-3274))
+
+Roll over Crown Copyright project determinations as part of New Year processes. ([HT-2884](https://tools.lib.umich.edu/jira/browse/HT-2884))
+
+Use `post_zephir_processing` submodule rather than a local copy for New Year processes.
+
+Scheduled reports cleanup. ([HT-3087](https://tools.lib.umich.edu/jira/browse/HT-3087))
+
 **Version 8.4.7 - August 9, 2021**
 
 Clean up Core review data with oddball `renDate` values. ([HT-2747](https://tools.lib.umich.edu/jira/browse/HT-2747))
