@@ -1,5 +1,13 @@
 Release notes for CRMS starting with **Version 6.0 - January 25, 2017**. For prior release notes see archived "Updates to CRMS."
 
+**Version 8.4.9 - February 8, 2022**
+
+Add `ic/man` to licensing interface. ([HT-3334](https://tools.lib.umich.edu/jira/browse/HT-3334))
+
+Remove reference to `ht_users.entityID`. ([HT-3304](https://tools.lib.umich.edu/jira/browse/HT-3304))
+
+Remove hardcoded 1923 from Commonwealth rights prediction. ([HT-2880](https://tools.lib.umich.edu/jira/browse/HT-2880))
+
 **Version 8.4.8 - January 11, 2022**
 
 Dynamically generate Publication Date date cheat sheet. ([HT-3274](https://tools.lib.umich.edu/jira/browse/HT-3274))
