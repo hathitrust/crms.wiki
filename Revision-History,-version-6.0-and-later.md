@@ -1,5 +1,11 @@
 Release notes for CRMS starting with **Version 6.0 - January 25, 2017**. For prior release notes see archived "Updates to CRMS."
 
+**Version 8.4.10 - February 24, 2022**
+
+Fix bug causing silent failure to load qualified candidates. ([HT-3356](https://tools.lib.umich.edu/jira/browse/HT-3356))
+
+Remove Crown Copyright project author clustering that prevents some old single reviews from getting a second one. ([HT-3343](https://tools.lib.umich.edu/jira/browse/HT-3343))
+
 **Version 8.4.9 - February 8, 2022**
 
 Add `ic/man` to licensing interface. ([HT-3334](https://tools.lib.umich.edu/jira/browse/HT-3334))
