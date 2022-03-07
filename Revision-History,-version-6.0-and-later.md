@@ -1,5 +1,11 @@
 Release notes for CRMS starting with **Version 6.0 - January 25, 2017**. For prior release notes see archived "Updates to CRMS."
 
+**Version 8.4.11 - March 7, 2022**
+
+Export both ticket and rightsholder as Rights DB note from Licensing facility. ([HT-3346](https://tools.lib.umich.edu/jira/browse/HT-3346))
+
+Fix `institutions.pl` failure to emit UTF-8 for Keio name entry. 
+
 **Version 8.4.10 - February 24, 2022**
 
 Fix bug causing silent failure to load qualified candidates. ([HT-3356](https://tools.lib.umich.edu/jira/browse/HT-3356))
