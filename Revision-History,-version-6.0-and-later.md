@@ -1,5 +1,13 @@
 Release notes for CRMS starting with **Version 6.0 - January 25, 2017**. For prior release notes see archived "Updates to CRMS."
 
+**Version 8.4.13 - March 30, 2022**
+
+Change sort order on Add to Queue page to use title + pub date. ([DEV-215](https://hathitrust.atlassian.net/browse/DEV-215))
+
+More intelligent handling of metadata errors when queueing volume for review. ([HT-3343](https://hathitrust.atlassian.net/browse/HT-3343))
+
+Prevent re-adding to queue from outside the scope of candidates based on entire catalog record.
+
 **Version 8.4.11, 8.4.12 - March 7, 2022**
 
 Export both ticket and rightsholder as Rights DB note from Licensing facility. ([HT-3346](https://tools.lib.umich.edu/jira/browse/HT-3346))
