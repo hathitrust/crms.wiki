@@ -1,5 +1,9 @@
 Release notes for CRMS starting with **Version 6.0 - January 25, 2017**. For prior release notes see archived "Updates to CRMS."
 
+**Version 8.4.14 - May 17, 2022**
+
+Change column order on Add to Queue page. ([DEV-273](https://hathitrust.atlassian.net/browse/DEV-273))
+
 **Version 8.4.13 - March 30, 2022**
 
 Change sort order on Add to Queue page to use title + pub date. ([DEV-215](https://hathitrust.atlassian.net/browse/DEV-215))
