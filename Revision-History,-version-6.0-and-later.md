@@ -1,5 +1,9 @@
 Release notes for CRMS starting with **Version 6.0 - January 25, 2017**. For prior release notes see archived "Updates to CRMS."
 
+**Version 8.4.16 - Jul 20, 2022**
+
+Licensing module uses new General Support project in hathitrust.atlassian.net ([DEV-348](https://hathitrust.atlassian.net/browse/DEV-348))
+
 **Version 8.4.15 - Jun 29, 2022**
 
 Fix SQL failure with empty string for `crms.mail.wait` column. (Hotfix)
