@@ -1,5 +1,9 @@
 Release notes for CRMS starting with **Version 6.0 - January 25, 2017**. For prior release notes see archived "Updates to CRMS."
 
+**Version 8.4.17 - Jul 27, 2022**
+
+Export licensing notes for Rights Database as UTF-8. ([DEV-332](https://hathitrust.atlassian.net/browse/DEV-332))
+
 **Version 8.4.16 - Jul 20, 2022**
 
 Licensing module uses new General Support project in hathitrust.atlassian.net ([DEV-348](https://hathitrust.atlassian.net/browse/DEV-348))
