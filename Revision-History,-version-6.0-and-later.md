@@ -1,5 +1,11 @@
 Release notes for CRMS starting with **Version 6.0 - January 25, 2017**. For prior release notes see archived "Updates to CRMS."
 
+**Version 8.4.18 - Oct 17, 2022**
+
+Document how to get what bib rights would be for an item currently. ([DEV-432](https://hathitrust.atlassian.net/browse/DEV-432))
+
+Prevent empty page name strings from being added to `user_pages`.
+
 **Version 8.4.17 - Jul 27, 2022**
 
 Export licensing notes for Rights Database as UTF-8. ([DEV-332](https://hathitrust.atlassian.net/browse/DEV-332))
